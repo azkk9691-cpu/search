@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+}
+
+
+header{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    background:#111;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#ff6a00;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#ff6a00;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hero{
+    height:500px;
+    background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba") center/cover;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:80px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:30px;
+}
+
+.search{
+    display:flex;
+    gap:10px;
+}
+
+.search input{
+    width:350px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+}
+
+.search button{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#ff6a00;
+    color:white;
+    cursor:pointer;
+}
+
+h2{
+    margin:40px 50px;
+}
+
+.movies{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    padding:0 50px 50px;
+}
+.input_001{
+    width: 300px;
+    height: 40px;
+}
+.btn_001{
+    height: 40px;
+}
+.card{
+    background:#151515;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+/* Tablet */
+@media (max-width: 1024px){
+
+    header{
+        padding:0 20px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .movies{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .search input{
+        width:250px;
+    }
+}
+
+/* Telefon */
+@media (max-width: 768px){
+
+    header{
+        flex-direction:column;
+        height:auto;
+        padding:15px;
+        gap:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .hero{
+        height:400px;
+    }
+
+    .overlay{
+        padding:20px;
+        text-align:center;
+        align-items:center;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .search{
+        flex-direction:column;
+        width:100%;
+        max-width:350px;
+    }
+
+    .search input{
+        width:100%;
+    }
+
+    .search button{
+        width:100%;
+    }
+
+    .movies{
+        grid-template-columns:1fr;
+        padding:20px;
+    }
+
+    h2{
+        margin:25px 20px;
+    }
+}
+
+
+/* Juda kichik telefonlar */
+@media (max-width: 480px){
+
+    .logo{
+        font-size:24px;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    .card img{
+        height:280px;
+    }
+}
+@media (max-width:768px){
+    .card video{
+        height:250px;
+    }
+}
